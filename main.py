@@ -1,14 +1,14 @@
 """One-Liner Laughs: a single funny sentence.
 
-Version 2, family witness: a restaurant rating system with
-exactly one scale, quoted verbatim at its highest score.
+Version 3, literal instruction: a serving size obeyed in
+four sittings instead of four people, four against four.
 """
 
 import os
 
 ENTRY = (
-    "My mum rates every restaurant by whether the waiter reminds "
-    'her of someone, and the best one scored "your cousin, but taller."'
+    'The recipe said "serves four," so I ate it in four '
+    "sittings and called that following instructions."
 )
 
 
