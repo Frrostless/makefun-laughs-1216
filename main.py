@@ -1,14 +1,13 @@
 """One-Liner Laughs: a single funny sentence.
 
-Version 5, money accounting: an $18 breakfast answered with
-$19 of toast, the one-dollar difference doing all the work.
+Final-window version: the houseplants' group chat, owner as cautionary tale.
 """
 
 import os
 
 ENTRY = (
-    "The hotel charged me $18 for breakfast, so I ate $19 "
-    "worth of toast out of pure accounting."
+    "My houseplants have a group chat and I'm only in it as a "
+    "cautionary tale about watering schedules."
 )
 
 
