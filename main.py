@@ -1,14 +1,14 @@
 """One-Liner Laughs: a single funny sentence.
 
-Version 4, bank-text confession: a fraud check on a $6
-sandwich answered honestly in the wrong register.
+Version 5, money accounting: an $18 breakfast answered with
+$19 of toast, the one-dollar difference doing all the work.
 """
 
 import os
 
 ENTRY = (
-    'My bank texted "was this you?" about a $6 sandwich, and '
-    'I replied "emotionally, yes" before I could stop myself.'
+    "The hotel charged me $18 for breakfast, so I ate $19 "
+    "worth of toast out of pure accounting."
 )
 
 
