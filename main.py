@@ -1,14 +1,14 @@
 """One-Liner Laughs: a single funny sentence.
 
-Version 1, politeness trap: a vague invitation taken literally
-for six years of kept-free Fridays, 2019 against six years.
+Version 2, family witness: a restaurant rating system with
+exactly one scale, quoted verbatim at its highest score.
 """
 
 import os
 
 ENTRY = (
-    'My neighbour said "we must do dinner sometime" in 2019, '
-    "so I have kept every Friday free for six years."
+    "My mum rates every restaurant by whether the waiter reminds "
+    'her of someone, and the best one scored "your cousin, but taller."'
 )
 
 
