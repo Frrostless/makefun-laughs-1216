@@ -1,14 +1,14 @@
 """One-Liner Laughs: a single funny sentence.
 
-Version 3, literal instruction: a serving size obeyed in
-four sittings instead of four people, four against four.
+Version 4, bank-text confession: a fraud check on a $6
+sandwich answered honestly in the wrong register.
 """
 
 import os
 
 ENTRY = (
-    'The recipe said "serves four," so I ate it in four '
-    "sittings and called that following instructions."
+    'My bank texted "was this you?" about a $6 sandwich, and '
+    'I replied "emotionally, yes" before I could stop myself.'
 )
 
 
